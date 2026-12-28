@@ -1,5 +1,7 @@
 # Homebrew tap of BSNSoft Solutions GmbH
 
+No `brew tap` needed: with the full name, Homebrew adds this tap by itself and trusts only the package you install.
+
 ## esj
 
     brew install bsnsoft/tap/esj
