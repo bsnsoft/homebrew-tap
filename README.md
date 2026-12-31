@@ -17,3 +17,12 @@ native executable of a release and verifies its checksum.
 
 [Wachhalter](https://github.com/bsnsoft/wachhalter) is a macOS desktop widget that keeps your Mac awake, with or
 without the display. The second command builds the app on your Mac and signs it with your own certificate.
+
+## mail-bridge
+
+    brew install bsnsoft/tap/mail-bridge
+    brew services start mail-bridge
+
+[mail-bridge](https://github.com/bsnsoft/mail-bridge) is a local MCP server that gives Claude, Codex and the ChatGPT
+desktop app access to your IMAP mailboxes. It can search, read, file and draft mail, but not send or delete it. The
+installation prints the commands that connect your assistant.
