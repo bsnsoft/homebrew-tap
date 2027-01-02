@@ -8,24 +8,24 @@
 class Esj < Formula
   desc "Read, check, convert and render EN 16931 invoices through the semantic model"
   homepage "https://github.com/bsnsoft/esj"
-  version "1.6.0"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/bsnsoft/esj/releases/download/v#{version}/esj-#{version}-native-macos-arm64.zip"
-      sha256 "ca4527974aad300922fd6828894576c1e9361f78550af97518b1c81e2d7933f7"
+      sha256 "460681214f1c854e156848a4728d04dbe48288de001e3ec3118776ae626c996d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/bsnsoft/esj/releases/download/v#{version}/esj-#{version}-native-linux-arm64.zip"
-      sha256 "1b4b0f9bc56d63bb78041910a1778016545e7daa32c8bb06ba3b69ab23fce181"
+      sha256 "bb4832c41bc2a8af160a6d49663c9b8e63b341b1c4c7ecb6cd28949801085fd6"
     end
     on_intel do
       url "https://github.com/bsnsoft/esj/releases/download/v#{version}/esj-#{version}-native-linux-x64.zip"
-      sha256 "0513c1e46bd0518139949b5ccf37e7682334aca78114954152dcf54f5ea73edd"
+      sha256 "54772a407b12c9c0e9f7ef47a40b44225590e62bfdc0aceceb9a6a9f0e504fe0"
     end
   end
 
